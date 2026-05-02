@@ -1,0 +1,20 @@
+# Environment
+.env
+.venv/
+
+# Audio
+recordings/
+audio/
+*.wav
+*.flac
+
+# Thanks mac
+.DS_Store
+
+# Code editors
+.idea
+.store
+.vscode
+
+# Local items with scratch in the name
+*scratch*
