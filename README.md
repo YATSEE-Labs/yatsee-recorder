@@ -67,7 +67,7 @@ Python dependencies:
 Clone the repository:
 
 ```bash
-git clone https://github.com/alias454/yatsee-recorder.git
+git clone https://github.com/YATSEE-Labs/yatsee-recorder.git
 cd yatsee-recorder
 ```
 
