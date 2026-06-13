@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yatsee-recorder"
+version = "0.1.0"
+description = "Small cross-platform desktop utility for recording audio to FLAC."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+authors = [
+    { name = "YATSEE Labs" }
+]
+dependencies = [
+    "customtkinter~=5.2.2",
+    "sounddevice~=0.5.5",
+    "soundfile~=0.13.1",
+    "numpy~=2.3.4"
+]
+
+[project.optional-dependencies]
+exe = [
+    "pyinstaller"
+]
+
+[project.gui-scripts]
+yatsee-recorder = "yatsee_sound_recorder:main"
+
+[tool.setuptools]
+py-modules = ["yatsee_sound_recorder"]

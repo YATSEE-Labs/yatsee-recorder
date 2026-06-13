@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 
 # Copyright (C) 2026 Alias454
-# Licensed under the AGPLv3. See LICENSE file for details.
+# Licensed under the Apache License, Version 2.0. See LICENSE file for details.
 """
 YATSEE Sound Recorder
 
@@ -705,6 +705,16 @@ class RecorderApp(ctk.CTk):
         self.destroy()
 
 
-if __name__ == "__main__":
+def main() -> int:
+    """
+    Run the YATSEE recorder GUI.
+
+    :return: Process exit code.
+    """
     app = RecorderApp()
     app.mainloop()
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
